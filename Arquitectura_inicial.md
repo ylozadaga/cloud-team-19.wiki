@@ -15,5 +15,5 @@ Los requerimientos se encuentran estructurados y detallados en el PBL. Click [aq
 ![class-diagram](https://user-images.githubusercontent.com/98726866/197099323-6c2764aa-c791-4386-b4b8-8b3bb94a3c50.png)
 
 ### Vista de despliegue
-![Diagrama Despliegue DevNube](https://user-images.githubusercontent.com/98660561/197104141-ce13fd5a-a32f-4ebd-a118-af91eabf9d0c.png)
+![Diagrama Despliegue DevNube](https://user-images.githubusercontent.com/98660561/197104889-0ca21ff7-d81a-43f6-a874-77e2fee232f9.png)
 
