@@ -5,7 +5,6 @@ Los requerimientos se encuentran estructurados y detallados en JIRA en el PBL. C
 ## Estrategia de Arquitectura
 
 ### Vista de contexto
-![Contexto_e_porra_web](
 ![Diagrama de contexto](https://user-images.githubusercontent.com/98726866/197102900-d59ebb31-100d-4c7c-b627-c10d76ab61f8.png)
 
 ### Vista funcional
