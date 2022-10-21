@@ -11,7 +11,6 @@ Los requerimientos se encuentran estructurados y detallados en JIRA en el PBL. C
 ![Diagrama C C DevNube](https://user-images.githubusercontent.com/98660561/197102314-201f5cdc-5dc6-4736-aa09-8361881bd4f7.png)
 
 ### Vista de información
-![Informacion_e_porra_web](
 ![class-diagram](https://user-images.githubusercontent.com/98726866/197099323-6c2764aa-c791-4386-b4b8-8b3bb94a3c50.png)
 
 ### Vista de despliegue
