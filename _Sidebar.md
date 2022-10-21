@@ -5,7 +5,7 @@
 #### HOME
 -----------------
 #### ARQUITECTURA
-   * [Arquitectura inicial](Arquitectura inicial) 
+   * [Arquitectura inicial](Arquitectura_inicial) 
 -----------------
 
 
