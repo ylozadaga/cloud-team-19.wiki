@@ -11,7 +11,8 @@ Los requerimientos se encuentran estructurados y detallados en JIRA en el PBL. C
 ![Diagrama C C DesarrAgil](https://user-images.githubusercontent.com/98660561/187128637-e1454956-73a7-4972-89b8-0b63842799b9.png)
 
 ### Vista de información
-![Informacion_e_porra_web](https://user-images.githubusercontent.com/98573254/187130495-663dba6d-96b7-4a20-b2e8-1efca19451bd.png)
+![Informacion_e_porra_web](
+![class-diagram](https://user-images.githubusercontent.com/98726866/197099323-6c2764aa-c791-4386-b4b8-8b3bb94a3c50.png))
 
 ### Vista de despliegue
 ![Diagrama Despliegue DesarrAgil](https://user-images.githubusercontent.com/98660561/187128680-595319c4-c85f-4a6f-94b5-0b084245f25b.png)
