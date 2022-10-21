@@ -1,5 +1,6 @@
 ## Contexto del problema
-El propósito de E-Porra es permitir el registro y administración de diferentes tipos de carreras, donde el administrador puede gestionar carreras, sus competidores y probabilidades de ganar cada competidior. Adicionalmente, el administrador puede gestionar las apuestas que se hacen en cada carrera, registrar los ganadores y generar reportes que le facilitan el pago de ganancias a los apostadores.
+Cloud conversion tool tiene como objetivo convertirse en una navaja suiza de la conversión de archivos; la estrategia es desarrollar una aplicación fácil de utilizar, que con acceder a ella y elegir entre las opciones disponibles, en pocos pasos el usuario obtenga el recurso deseado.
+
 ## Requerimientos
 Los requerimientos se encuentran estructurados y detallados en JIRA en el PBL. Clic [aquí](https://cefigueredo.atlassian.net/jira/software/projects/T17/boards/1/backlog)
 ## Estrategia de Arquitectura
