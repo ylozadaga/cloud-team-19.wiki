@@ -5,7 +5,7 @@
 #### HOME
 -----------------
 #### ARQUITECTURA
-   * [Diagrama de clases](Link) 
+   * [Arquitectura inicial](Arquitectura inicial) 
 -----------------
 
 
