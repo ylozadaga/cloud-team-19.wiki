@@ -16,27 +16,3 @@ Los requerimientos se encuentran estructurados y detallados en el PBL. Click [aq
 
 ### Vista de despliegue
 ![Diagrama Despliegue DesarrAgil](https://user-images.githubusercontent.com/98660561/187128680-595319c4-c85f-4a6f-94b5-0b084245f25b.png)
-
-## Control de cambios
-<table>
-  <tr>
-      <th>ID</th>
-      <td colspan="2">C1</td>
-  </tr>
-  <tr>
-      <th>Tipo</th>
-      <td colspan="2"></td>
-  </tr>
-  <tr>
-      <th>Cambio</th>
-      <td colspan="2"></td>
-  </tr>
-  <tr>
-      <th>Impacto</th>
-      <td colspan="2"></td>
-  </tr>
-  <tr>
-      <th>Decisión</th>
-      <td colspan="2"></td>
-  </tr>
-</table>
