@@ -5,6 +5,6 @@
 | HU03          | Consultar tareas         |api/tasks               |Permite recuperar todas las tareas de conversión de un usuario autorizado en l aplicación.  | Yosef Lozada    |
 | HU04          | Crear tarea              |api/tasks               | | Alejandro Russi |
 | HU05          | Obtener detalle de tarea |api/tasks/<int:id_task> | | Yosef Lozada    |
-| HU06          | Actualizar el formato    |/api/tasks/<int:id_task>| | Alejandro Russi |
-| HU07          | Eliminar tarea           |api/tasks/<int:id_task>| | Nicolas Escobar |
-| HU08          | Descargar un archivo     |api/files/<filename>    | | Nicolas Escobar |
+| HU06          | Actualizar el formato    |/api/tasks/<int:id_task>| Permite actualizar la información de una tarea en la aplicación, le facilita al usuario actualizar el formato de conversión de un archivo ya disponible en la aplicación. El usuario requiere autorización.| Alejandro Russi |
+| HU07          | Eliminar tarea           |api/tasks/<int:id_task>| Permite eliminar una tarea en la aplicación. El usuario requiere autorización.| Nicolas Escobar |
+| HU08          | Descargar un archivo     |api/files/<filename>    |  Permite recuperar el archivo original o procesado| Nicolas Escobar |
