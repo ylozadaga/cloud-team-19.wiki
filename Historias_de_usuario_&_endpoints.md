@@ -1,7 +1,6 @@
 | Identificador | Nombre                   |Endpoints|Descripción Endpoints |Responsable     |
 | ------------- | ------------------------ | ------------------------ | ------------------------ | --------------- |
-| HU01          | Registrar cuenta         |api/auth/signup          | Permite crear una cuenta de usuario, con los campos usuario, correo electrónico y contraseña. El usuario y el correo electrónico deben ser únicos en la plataforma, la contraseña debe seguir unos lineamientos mínimos de seguridad, además debe ser  solicitada dos veces para que el usuario confirme que ingresa la contraseña  correctamente.
- | Edwin Torres    |
+| HU01          | Registrar cuenta         |api/auth/signup          | Permite crear una cuenta de usuario, con los campos usuario, correo electrónico y contraseña. El usuario y el correo electrónico deben ser únicos en la plataforma, la contraseña debe seguir unos lineamientos mínimos de seguridad, además debe ser  solicitada dos veces para que el usuario confirme que ingresa la contraseña  correctamente.| Edwin Torres    |
 | HU02          | Iniciar sesión           |/api/auth/login         | | Edwin Torres    |
 | HU03          | Consultar tareas         |api/tasks               | | Yosef Lozada    |
 | HU04          | Crear tarea              |api/tasks               | | Alejandro Russi |
