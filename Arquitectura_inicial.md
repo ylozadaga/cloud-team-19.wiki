@@ -5,9 +5,6 @@ Cloud conversion tool tiene como objetivo convertirse en una navaja suiza de la 
 Los requerimientos se encuentran estructurados y detallados en el PBL. Click [aquí](Link)
 ## Estrategia de Arquitectura
 
-### Vista de contexto
-![Diagrama de contexto](https://user-images.githubusercontent.com/98726866/197102900-d59ebb31-100d-4c7c-b627-c10d76ab61f8.png)
-
 ### Vista funcional
 ![Diagrama C C DevNube](https://user-images.githubusercontent.com/98660561/197102314-201f5cdc-5dc6-4736-aa09-8361881bd4f7.png)
 
