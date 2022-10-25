@@ -10,7 +10,7 @@
    * [POSTMAN Verificación funcional](video_demo)
 -----------------
 #### ANÁLISIS DE CAPACIDAD
-   * [Plan de Análisis](Plan_de_Análisis) 
+   * [Plan y Análisis de capacidad](Plan_de_Análisis) 
 -----------------
 
 
