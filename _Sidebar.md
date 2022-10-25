@@ -11,7 +11,6 @@
 -----------------
 #### ANÁLISIS DE CAPACIDAD
    * [Plan de Análisis](Plan_de_Análisis) 
-   * [Análisis](Análisis_de_capacidad) 
 -----------------
 
 
