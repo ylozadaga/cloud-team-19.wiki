@@ -8,9 +8,11 @@
    * [Arquitectura inicial](Arquitectura_inicial) 
    * [Historias de Usuario & endpoints](Historias_de_usuario_&_endpoints)
    * [POSTMAN Verificación funcional](video_demo)
+
 -----------------
 #### ANÁLISIS DE CAPACIDAD
    * [Plan y Análisis de capacidad](Plan_de_Análisis) 
 -----------------
 
-
+####  DESPLIEGUE BÁSICO EN LA NUBE MIGRACIÓN DE UNA APLICACIÓN WEB A LA NUBE PÚBLICA
+   * [Arquitectura, conclusiones y consideraciones](Arquitectura_conclusiones_y_consideraciones) 
