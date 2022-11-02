@@ -1,8 +1,6 @@
 ## Contexto del problema
 Cloud conversion tool tiene como objetivo convertirse en una navaja suiza de la conversión de archivos; la estrategia es desarrollar una aplicación fácil de utilizar, que con acceder a ella y elegir entre las opciones disponibles, en pocos pasos el usuario obtenga el recurso deseado.
 
-## Requerimientos
-Los requerimientos se encuentran estructurados y detallados en el PBL. Click [aquí](Link)
 ## Estrategia de Arquitectura
 
 ### Vista funcional
