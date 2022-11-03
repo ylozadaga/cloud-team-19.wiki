@@ -5,7 +5,7 @@
 #### HOME
 -----------------
 #### BACKEND REST + PROCESAMIENTO ASÍNCRONO APLICACIONES WEB ESCALABLES EN UN ENTORNO TRADICIONAL
-   * [Arquitectura inicial](Arquitectura_inicial) 
+   * [Arquitectura](Arquitectura_inicial) 
    * [Historias de Usuario & endpoints](Historias_de_usuario_&_endpoints)
    * [POSTMAN Verificación funcional](video_demo)
 
