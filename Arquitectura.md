@@ -3,6 +3,9 @@ Cloud conversion tool tiene como objetivo convertirse en una navaja suiza de la 
 
 ## Estrategia de Arquitectura
 
+### Vista de contexto 
+![model contexto](https://user-images.githubusercontent.com/98726866/199630376-12ef18e6-e33b-44f6-8d4d-6db1263cf3a9.png)
+
 ### Vista funcional
 ![Diagrama C C DevNube](https://user-images.githubusercontent.com/98660561/197102314-201f5cdc-5dc6-4736-aa09-8361881bd4f7.png)
 
