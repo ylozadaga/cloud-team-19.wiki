@@ -15,4 +15,5 @@
 -----------------
 
 ####  DESPLIEGUE BÁSICO EN LA NUBE MIGRACIÓN DE UNA APLICACIÓN WEB A LA NUBE PÚBLICA
-   * [Arquitectura, conclusiones y consideraciones](Arquitectura_conclusiones_y_consideraciones) 
+   * [Arquitectura](Arquitectura_inicial) 
+   * [conclusiones y consideraciones](Conclusiones_y_consideraciones) 
