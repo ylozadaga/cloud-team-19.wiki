@@ -15,5 +15,6 @@ Cloud conversion tool tiene como objetivo convertirse en una navaja suiza de la 
 ![class-diagram](https://user-images.githubusercontent.com/98726866/197099323-6c2764aa-c791-4386-b4b8-8b3bb94a3c50.png)
 
 ### Vista de despliegue
-![Diagrama Despliegue DevNube](https://user-images.githubusercontent.com/98660561/197104889-0ca21ff7-d81a-43f6-a874-77e2fee232f9.png)
+![Despliegue Nube](https://user-images.githubusercontent.com/98660561/205807731-c5238441-44fa-4cae-8f19-5b0f82499227.png)
+
 
