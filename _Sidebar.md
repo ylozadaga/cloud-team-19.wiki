@@ -24,5 +24,5 @@
 
 -----------------
 #### SISTEMA DE CONVERSION CLOUD DESPLIGUE PAAS
-   * [Arquitectura](Arquitectura-Pass)
+   * [Arquitectura](Arquitectura-PaaS)
    * [Presentación Video](https://uniandes-my.sharepoint.com/:v:/g/personal/y_lozada_uniandes_edu_co/EYePWjo5ifZIuM_I8vActMMBNbsdZ75jzDcOlD6OaFcMcA?e=1YKoI9)
